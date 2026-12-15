@@ -89,3 +89,28 @@ Testing/
 /benchmark-results/
 /passed*-strategy*.txt
 /failed*-strategy*.txt
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Windows build directories
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio intermediate files
+*.tlog
+*.lastbuildstate
+*.recipe
+*.metagen
+
+# Windows installer
+*.msi
+*.msm
+*.msp
+*-Setup.zip
